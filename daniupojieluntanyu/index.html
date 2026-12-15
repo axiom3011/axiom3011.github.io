@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大牛破解论坛_技术资源交流社区_软件逆向与安全学习平台</title>
+<meta name="description" content="大牛破解论坛是面向技术爱好者的资源交流社区，提供软件逆向分析、安全研究、编程技巧与工具使用经验分享，倡导合法合规学习，汇聚各路技术大牛共同成长。">
+<meta name="keywords" content="大牛破解论坛,技术资源交流社区,软件逆向,安全研究,编程技巧">
+<meta name="theme-color" content="#1b3a5c">
+<link rel="canonical" href="https://www.daniupojie.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大牛破解论坛",
+  "url": "https://www.daniupojie.example/",
+  "description": "面向技术爱好者的资源交流社区，专注软件逆向分析、安全研究与编程技巧分享。",
+  "foundingDate": "2018-05-20",
+  "sameAs": ["https://www.daniupojie.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2f6f9f;
+  --accent:#e08a2e;
+  --accent-2:#f4b860;
+  --ink:#1d2733;
+  --muted:#5b6b7c;
+  --line:#d9e2ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#2e8b57;
+  --danger:#c0423f;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(27,58,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(27,58,92,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  box-shadow:0 2px 12px rgba(0,0,0,.12);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;color:#fff;font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--accent-2)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  display:grid;place-items:center;color:#1b3a5c;font-weight:900;font-size:1rem;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  color:#dbe7f3;padding:.5rem .8rem;border-radius:8px;font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;cursor:pointer;border-radius:10px;font-family:inherit;
+  padding:.65rem 1.15rem;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9771f;color:#fff;text-decoration:none;box-shadow:0 6px 16px rgba(224,138,46,.35)}
+.btn-ghost{background:transparent;color:#dbe7f3;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.btn-outline{background:transparent;color:var(--brand);border:1.5px solid var(--brand-2)}
+.btn-outline:hover{background:var(--brand);color:#fff;text-decoration:none}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:.4rem .6rem;font-size:1.15rem;line-height:1;cursor:pointer}
+
+@media (max-width:1024px){
+  nav.main-nav a{padding:.45rem .55rem;font-size:.9rem}
+  .nav-actions .btn{padding:.55rem .8rem;font-size:.88rem}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--brand);border-top:1px solid rgba(255,255,255,.15);
+    padding:.6rem 0 1rem;box-shadow:0 10px 24px rgba(0,0,0,.25);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:0 1rem}
+  nav.main-nav a{display:block;padding:.75rem .9rem;font-size:1rem}
+  .nav-actions .btn-ghost{display:none}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#122b45 0%,#1b3a5c 45%,#2f6f9f 100%);
+  padding:4rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(ellipse at center,rgba(224,138,46,.22),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.35;margin:.4rem 0 1rem;font-weight:800}
+.hero h1 .hl{color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:#d5e3f0;margin:0 0 1.6rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.hero-tags span{
+  font-size:.82rem;padding:.3rem .75rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eaf2f9;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-panel{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;margin:0 0 1rem;color:var(--accent-2);letter-spacing:1px;font-weight:700}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hero-stats div{background:rgba(255,255,255,.07);border-radius:10px;padding:.7rem .8rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.3}
+.hero-stats small{color:#bfd2e4;font-size:.8rem}
+@media (max-width:860px){
+  .hero{padding:2.6rem 0 3rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.45rem,2.4vw,1.9rem);margin:.2rem 0 .6rem;font-weight:800;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;
+}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media (max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 6px rgba(27,58,92,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:.1rem 0 .55rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0 0 .9rem;color:var(--muted);font-size:.95rem;flex:1}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.card .tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-2);background:#eaf2fa;
+  border-radius:999px;padding:.12rem .6rem;margin-bottom:.6rem;align-self:flex-start;font-weight:600;
+}
+
+/* Feature list */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem;text-align:left;
+}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f1fa,#d5e6f5);color:var(--brand);font-size:1.25rem;margin-bottom:.8rem;
+}
+.feature h3{font-size:1rem;margin:0 0 .4rem;color:var(--brand)}
+.feature p{margin:0;font-size:.9rem;color:var(--muted)}
+@media (max-width:960px){.features{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.features{grid-template-columns:1fr}}
+
+/* Articles */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:.35rem .7rem}
+.search-box input{
+  border:none;outline:none;font-family:inherit;font-size:.92rem;background:transparent;
+  padding:.3rem .2rem;color:var(--ink);width:170px;
+}
+.search-box input::placeholder{color:#93a3b3}
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:820px){.article-list{grid-template-columns:1fr}}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.article:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{margin:0;font-size:1.05rem;color:var(--brand)}
+.article p{margin:0;color:var(--muted);font-size:.92rem}
+.article .row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+.article .meta{font-size:.78rem;color:var(--muted)}
+.actions{display:flex;gap:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-family:inherit;
+  background:#f2f6fb;border:1px solid var(--line);color:var(--muted);
+  border-radius:999px;padding:.25rem .7rem;cursor:pointer;transition:all .18s;
+}
+.act:hover{color:var(--brand);border-color:var(--brand-2)}
+.act.liked{background:#fdeee0;color:#b46414;border-color:var(--accent)}
+.act.saved{background:#e8f5ee;color:var(--ok);border-color:#a9d8bd}
+.empty-msg{padding:2rem;text-align:center;color:var(--muted);display:none}
+
+/* Guide / Detail */
+.guide-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start}
+@media (max-width:860px){.guide-grid{grid-template-columns:1fr}}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step}
+.steps li{
+  position:relative;padding:0 0 1.4rem 3rem;counter-increment:step;
+}
+.steps li::before{
+  content:counter(step);position:absolute;left:0;top:0;
+  width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.9rem;
+}
+.steps li::after{
+  content:"";position:absolute;left:.95rem;top:2.2rem;bottom:.2rem;width:2px;background:var(--line);
+}
+.steps li:last-child::after{display:none}
+.steps h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.steps p{margin:0;color:var(--muted);font-size:.93rem}
+.side-note{
+  background:linear-gradient(160deg,#1b3a5c,#2f6f9f);color:#fff;border-radius:var(--radius);
+  padding:1.5rem;position:sticky;top:90px;
+}
+.side-note h3{margin:0 0 .6rem;font-size:1.05rem;color:var(--accent-2)}
+.side-note p{margin:0 0 1rem;font-size:.9rem;color:#d6e5f2}
+.side-note ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:#d6e5f2;line-height:2}
+
+/* FAQ */
+.faq{max-width:840px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#f4f8fc}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.93rem}
+
+/* Footer */
+footer.site-footer{background:#122b45;color:#c3d4e4;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.5px}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c3d4e4}
+.site-footer a:hover{color:var(--accent-2);text-decoration:none}
+.footer-about p{margin:.7rem 0 0;line-height:1.8;color:#9db4c9}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8ba3b9;font-size:.82rem}
+
+/* Back to top & toast */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;z-index:200;opacity:0;visibility:hidden;transition:all .3s;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(15,28,42,.55);z-index:300;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-backdrop.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1.2rem}
+.modal .close{
+  position:absolute;right:.8rem;top:.5rem;background:none;border:none;font-size:1.5rem;
+  color:var(--muted);cursor:pointer;line-height:1;padding:.3rem .5rem;border-radius:6px;
+}
+.modal .close:hover{color:var(--danger);background:#f4f7fb}
+.modal form{display:flex;flex-direction:column;gap:.7rem}
+.modal input,.modal textarea{
+  font-family:inherit;font-size:.92rem;border:1.5px solid var(--line);border-radius:8px;
+  padding:.6rem .8rem;outline:none;resize:vertical;
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.4rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="大牛破解论坛首页">
+      <span class="logo-mark" aria-hidden="true">牛</span>
+      <span>大牛破解论坛</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#community">社区简介</a></li>
+        <li><a href="#resources">资源专区</a></li>
+        <li><a href="#articles">技术文章</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制链接</button>
+      <button class="btn btn-primary" type="button" id="joinBtn">申请加入</button>
+      <button class="nav-toggle" type="button" id="navToggle" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">Technical Community · Since 2018</span>
+        <h1 id="hero-title">大牛破解论坛：与<span class="hl">技术大牛</span>同行，在交流中读懂逆向与安全</h1>
+        <p class="lead">大牛破解论坛是一个以技术分享为核心的中文社区，围绕软件逆向分析、安全研究、编程技巧与工具经验展开讨论。我们坚持合法合规、尊重原创，把讨论落在原理与方法上，让每一位技术爱好者都能在大牛破解论坛找到值得深读的帖子与靠谱的同行。</p>
+        <div class="hero-tags" aria-label="社区关键词">
+          <span>软件逆向分析</span>
+          <span>安全研究</span>
+          <span>编程技巧</span>
+          <span>工具经验</span>
+          <span>技术问答</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#resources">浏览资源专区</a>
+          <a class="btn btn-ghost" href="#guide">查看入门指南</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="社区数据概览">
+        <h2>社区运行概览</h2>
+        <div class="hero-stats">
+          <div><strong>12.6 万</strong><small>累计注册会员</small></div>
+          <div><strong>4.8 万</strong><small>技术主题帖</small></div>
+          <div><strong>860+</strong><small>活跃技术作者</small></div>
+          <div><strong>7 年</strong><small>持续运营时间</small></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Community intro -->
+  <section id="community" aria-labelledby="community-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">About The Community</span>
+        <h2 id="community-title">大牛破解论坛是一个怎样的技术社区</h2>
+        <p>从早期的技术问答小组，到今天覆盖逆向、安全、编程与工具实践的综合交流平台，大牛破解论坛始终把“讲清楚原理”放在第一位。我们相信，真正的技术成长来自理解，而不是复制。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <h3>逆向分析板块</h3>
+          <p>围绕程序结构、调试思路与静态分析方法展开讨论，强调从原理出发理解程序行为，帮助会员建立系统的分析能力。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🛡</div>
+          <h3>安全研究专区</h3>
+          <p>聚焦漏洞成因、防护思路与安全编码实践，鼓励在合法授权的环境中做实验，讨论如何把安全意识落到日常开发里。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⌨</div>
+          <h3>编程技巧合集</h3>
+          <p>覆盖 Python、C/C++、JavaScript 等常用语言，分享调试技巧、工程组织方式与性能优化经验，内容偏实战易上手。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>工具经验交流</h3>
+          <p>从调试器、反汇编工具到抓包与虚拟化环境，讨论工具的适用场景与使用心得，帮助会员少走弯路、提高效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources" class="alt-bg" aria-labelledby="resources-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Resource Zone</span>
+        <h2 id="resources-title">资源专区：按主题快速找到你需要的方向</h2>
+        <p>大牛破解论坛把内容按技术方向重新整理，从基础调试到进阶分析，每个主题都配有导读帖与讨论区，方便新老会员各取所需。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">逆向基础</span>
+          <h3>程序调试与断点技巧</h3>
+          <p>从单步执行到条件断点，系统梳理调试过程中的观察方法与记录习惯，帮助初学者建立完整的分析流程。</p>
+          <div class="meta"><span>阅读 2.4 万</span><span>讨论 326</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">安全实践</span>
+          <h3>安全编码规范整理</h3>
+          <p>汇总常见输入校验、权限控制与日志审计的实践要点，适合开发者在项目早期就把安全边界设计清楚。</p>
+          <div class="meta"><span>阅读 1.9 万</span><span>讨论 214</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">编程技巧</span>
+          <h3>调试脚本的编写思路</h3>
+          <p>用脚本自动化重复的分析步骤，减少手工操作带来的误差，帖子附有完整的思路拆解与示例代码片段。</p>
+          <div class="meta"><span>阅读 1.6 万</span><span>讨论 187</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">环境搭建</span>
+          <h3>隔离实验环境的搭建</h3>
+          <p>介绍如何规划虚拟化与快照策略，在安全隔离的环境中做技术验证，兼顾效率与可控性。</p>
+          <div class="meta"><span>阅读 1.3 万</span><span>讨论 142</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">工具心得</span>
+          <h3>反汇编工具的选型对比</h3>
+          <p>从界面、脚本能力与协作场景出发，对比几款主流反汇编工具的适用边界，给出选择建议。</p>
+          <div class="meta"><span>阅读 1.1 万</span><span>讨论 98</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">社区文化</span>
+          <h3>发帖规范与版权说明</h3>
+          <p>明确发帖格式、原创声明与引用规范，鼓励分享原创分析与学习笔记，共同维护社区讨论氛围。</p>
+          <div class="meta"><span>阅读 9800</span><span>讨论 76</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles with filter + search + like/save -->
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Latest Articles</span>
+        <h2 id="articles-title">技术文章：来自大牛破解论坛会员的一线经验</h2>
+        <p>以下是近期在大牛破解论坛里获得较多讨论的帖子，你可以按标签筛选，或直接搜索感兴趣的主题。</p>
+      </div>
+      <div class="toolbar">
+        <div class="filter-tags" role="group" aria-label="按标签筛选文章">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="逆向" type="button">逆向</button>
+          <button class="chip" data-filter="安全" type="button">安全</button>
+          <button class="chip" data-filter="编程" type="button">编程</button>
+          <button class="chip" data-filter="工具" type="button">工具</button>
+        </div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索文章标题或内容" aria-label="搜索文章">
+        </div>
+      </div>
+      <div class="article-list" id="articleList">
+        <article class="article" data-tags="逆向 工具">
+          <h3>一次静态分析流程的完整复盘</h3>
+          <p>从样本信息登记、字符串观察到关键逻辑定位，记录一次偏向静态分析的完整流程，重点在于记录方法与判断依据。</p>
+          <div class="row">
+            <span class="meta">作者：北岸 · 2026-11-28</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="安全 编程">
+          <h3>输入校验为什么总在边界出问题</h3>
+          <p>结合常见业务场景，拆解输入校验中最容易遗漏的边界条件，并给出可落地的校验分层设计思路。</p>
+          <div class="row">
+            <span class="meta">作者：林深 · 2026-11-24</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="编程 工具">
+          <h3>用脚本批量整理分析笔记</h3>
+          <p>分析过程中会产生大量零散记录，本文分享一个轻量脚本思路，把笔记按日期与主题自动归档，方便后续检索。</p>
+          <div class="row">
+            <span class="meta">作者：阿砚 · 2026-11-20</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">74</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="安全 逆向">
+          <h3>授权测试中的合规边界讨论</h3>
+          <p>技术实践离不开合规前提。本文梳理授权范围、数据留存与结果披露三个环节的注意事项，供社区会员参考。</p>
+          <div class="row">
+            <span class="meta">作者：程远 · 2026-11-15</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">152</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="工具 编程">
+          <h3>调试器常用快捷键组合整理</h3>
+          <p>把高频调试操作整理成几张速查表，覆盖断点管理、内存查看与调用栈切换，适合刚接触逆向分析的会员。</p>
+          <div class="row">
+            <span class="meta">作者：知白 · 2026-11-09</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">63</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="article" data-tags="逆向 编程">
+          <h3>从调用栈读程序执行路径</h3>
+          <p>调用栈是理解程序行为的重要线索。文章用多个实例说明如何根据栈帧信息还原执行路径与参数传递关系。</p>
+          <div class="row">
+            <span class="meta">作者：南舟 · 2026-11-03</span>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="n">110</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的文章，换个关键词或标签试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" class="alt-bg" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Getting Started</span>
+        <h2 id="guide-title">新手入门指南：如何在大牛破解论坛高效学习</h2>
+        <p>很多新会员第一次进入大牛破解论坛时会被大量技术帖淹没。下面这份四步路径，帮你把学习节奏理顺。</p>
+      </div>
+      <div class="guide-grid">
+        <ol class="steps">
+          <li>
+            <h3>先明确方向与学习目标</h3>
+            <p>逆向分析、安全研究、编程技巧是三条不同的成长路径。建议先选定一个方向，再围绕它阅读导读帖，避免同时铺开导致精力分散。</p>
+          </li>
+          <li>
+            <h3>从基础帖开始建立概念框架</h3>
+            <p>大牛破解论坛的新手区整理了术语表与基础概念帖，先读这些内容，能让你在后续阅读进阶帖时不被陌生名词打断。</p>
+          </li>
+          <li>
+            <h3>动手复现并记录过程</h3>
+            <p>看懂和做出来之间隔着一段距离。建议在隔离环境中复现帖中步骤，把每一步的现象与判断记录成笔记，这也是社区最欢迎的分享内容。</p>
+          </li>
+          <li>
+            <h3>参与讨论并输出自己的总结</h3>
+            <p>在帖子下提问、补充或纠正，是最快的成长方式。当你完整走完一个分析流程后，把过程整理成帖发出来，往往能获得更多有价值的反馈。</p>
+          </li>
+        </ol>
+        <aside class="side-note" aria-label="学习提示">
+          <h3>社区学习提示</h3>
+          <p>技术能力越强，越需要对边界保持敬畏。以下三点是每位会员都应遵守的底线。</p>
+          <ul>
+            <li>只在合法授权范围内做技术验证</li>
+            <li>尊重原创，引用注明来源</li>
+            <li>分享讨论以原理与方法为主</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Member Voices</span>
+        <h2 id="voices-title">他们在论坛里的成长片段</h2>
+        <p>大牛破解论坛的活跃会员来自不同行业，有在校学生、后端工程师，也有安全方向的研究者。以下是他们分享的学习体会。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">后端工程师</span>
+          <h3>“先学会提问，再学会搜索”</h3>
+          <p>刚来社区时我习惯直接发问，后来发现很多问题在导读帖里已有答案。现在我更愿意先搜索、再整理问题，发帖质量高了，回复也更有针对性。</p>
+          <div class="meta"><span>会员：青山</span><span>加入 3 年</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">在校学生</span>
+          <h3>“复盘比刷帖更重要”</h3>
+          <p>跟着帖子做了一遍不等于掌握。我开始把每次分析过程写成复盘笔记，坚持三个月后，对调试流程和工具使用明显更熟练了。</p>
+          <div class="meta"><span>会员：小舟</span><span>加入 1 年</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">安全研究者</span>
+          <h3>“讨论让我发现自己忽略的细节”</h3>
+          <p>发帖最大的收获不是点赞，而是有人指出你分析里跳过的步骤。社区里认真回复的会员很多，这种讨论氛围很难得。</p>
+          <div class="meta"><span>会员：阿珂</span><span>加入 4 年</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于大牛破解论坛的常见问答</h2>
+        <p>整理了新会员最常问的几个问题，点击展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大牛破解论坛主要讨论什么内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>社区主要围绕软件逆向分析、安全研究、编程技巧与工具使用经验展开。所有讨论以原理与学习方法为主，鼓励原创分析和技术复盘，不支持任何脱离合法授权的行为。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手没有基础可以加入吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。大牛破解论坛设有新手区与导读帖，从基础概念、调试流程到工具使用都有入门内容。建议按入门指南的顺序循序学习，遇到问题先搜索再提问。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">发帖有什么规范需要注意？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>请保证内容为原创或已获得授权，引用他人观点需注明来源；标题应清晰描述主题，正文尽量包含背景、过程与结论；禁止发布违规内容和未经授权的资源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何成为活跃作者并获得推荐？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>持续输出高质量原创分析是唯一途径。内容结构完整、方法可复现、讨论有深度的帖子会被编辑推荐到资源专区，优质作者也将获得社区认证标识。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">社区对内容合规性有什么要求？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>所有技术讨论必须建立在合法授权与学习研究的前提上。涉及实际系统的测试需获得明确许可，社区会移除任何违规或具有现实危害性的内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Join -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Join Us</span>
+        <h2 id="contact-title">加入大牛破解论坛，和同路人一起精进</h2>
+        <p>无论你是刚接触逆向分析的新手，还是已有多年经验的技术从业者，这里都有值得交流的伙伴。填写申请，我们会尽快与你联系。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>申请加入社区</h3>
+          <p>提交你的技术方向与学习目标，社区管理员会在三个工作日内回复。我们更看重持续学习的意愿，而不是现有头衔。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn btn-primary" type="button" id="joinBtn2">提交加入申请</button>
+            <button class="btn btn-outline" type="button" id="shareBtn">分享本站</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>联系与反馈</h3>
+          <p>如果你对社区内容有建议，或发现帖子存在版权与合规问题，欢迎通过举报入口反馈。我们会认真处理每一条意见，并及时同步结果。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <button class="btn btn-outline" type="button" id="reportBtn">我要反馈</button>
+            <a class="btn btn-outline" href="#faq">查看常见问答</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="logo" href="#top" style="font-size:1.1rem">
+          <span class="logo-mark" aria-hidden="true">牛</span>
+          <span>大牛破解论坛</span>
+        </a>
+        <p>大牛破解论坛是一个专注技术分享的中文社区，围绕软件逆向分析、安全研究、编程技巧与工具经验展开讨论，倡导合法合规、尊重原创的学习方式。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#community">社区简介</a></li>
+          <li><a href="#resources">资源专区</a></li>
+          <li><a href="#articles">技术文章</a></li>
+          <li><a href="#guide">入门指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习入口</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#voices">会员故事</a></li>
+          <li><a href="#contact">申请加入</a></li>
+          <li><a href="#articles">标签筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区说明</h4>
+        <ul>
+          <li><a href="#faq">发帖规范</a></li>
+          <li><a href="#faq">版权声明</a></li>
+          <li><a href="#contact">反馈渠道</a></li>
+          <li><a href="#guide">学习路径</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2018–2026 大牛破解论坛 · 技术交流社区</span>
+      <span>本站内容仅供技术学习与讨论，请遵守法律法规与授权边界</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交加入申请</h3>
+    <p id="modalDesc">填写基本信息，社区管理员会在三个工作日内回复你。</p>
+    <form id="modalForm">
+      <input type="text" id="fieldName" placeholder="你的昵称" aria-label="昵称" required>
+      <input type="text" id="fieldDirection" placeholder="感兴趣的技术方向" aria-label="技术方向">
+      <textarea id="fieldMsg" rows="3" placeholder="简单介绍你的学习目标" aria-label="学习目标"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-outline" type="button" id="modalCancel">取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Mobile nav */
+  var navToggle = $('#navToggle');
+  var mainNav = $('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  $$('nav.main-nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toastEl = $('#toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* Copy link */
+  $('#copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  $('#shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可将本站地址发送给朋友');
+    }
+  });
+
+  /* Article filter + search */
+  var chips = $$('.chip');
+  var articles = $$('.article');
+  var searchInput = $('#searchInput');
+  var emptyMsg = $('#emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like buttons */
+  $$('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var nEl = btn.querySelector('.n');
+      var n = parseInt(nEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      nEl.textContent = liked ? (n + 1) : (n - 1);
+      showToast(liked ? '感谢你的点赞支持' : '已取消点赞');
+    });
+  });
+
+  /* Save buttons */
+  $$('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ accordion */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* Back to top */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Modal */
+  var backdrop = $('#modalBackdrop');
+  var modalTitle = $('#modalTitle');
+  var modalDesc = $('#modalDesc');
+  var modalForm = $('#modalForm');
+  var formMode = 'join';
+
+  function openModal(mode){
+    formMode = mode;
+    if(mode === 'report'){
+      modalTitle.textContent = '内容反馈';
+      modalDesc.textContent = '请简要描述你遇到的问题，我们会尽快核实与处理。';
+      $('#fieldName').placeholder = '你的昵称（可选）';
+      $('#fieldDirection').placeholder = '相关帖子标题或链接';
+      $('#fieldMsg').placeholder = '问题描述';
+    }else{
+      modalTitle.textContent = '提交加入申请';
+      modalDesc.textContent = '填写基本信息，社区管理员会在三个工作日内回复你。';
+      $('#fieldName').placeholder = '你的昵称';
+      $('#fieldDirection').placeholder = '感兴趣的技术方向';
+      $('#fieldMsg').placeholder = '简单介绍你的学习目标';
+    }
+    backdrop.classList.add('show');
+    setTimeout(function(){ $('#fieldName').focus(); }, 60);
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+    modalForm.reset();
+  }
+
+  $('#joinBtn').addEventListener('click', function(){ openModal('join'); });
+  $('#joinBtn2').addEventListener('click', function(){ openModal('join'); });
+  $('#reportBtn').addEventListener('click', function(){ openModal('report'); });
+  $('#modalClose').addEventListener('click', closeModal);
+  $('#modalCancel').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){ if(e.target === backdrop){ closeModal(); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')){ closeModal(); }
+  });
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = $('#fieldName').value.trim();
+    if(!name){
+      showToast('请先填写昵称');
+      return;
+    }
+    closeModal();
+    showToast(formMode === 'report' ? '反馈已提交，感谢你的帮助' : '申请已提交，请留意后续通知');
+  });
+})();
+</script>
+</body>
+</html>
