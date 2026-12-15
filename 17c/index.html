@@ -1,0 +1,1002 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17c网页版最新登录地址_官网入口直达_安全访问指南</title>
+<meta name="description" content="17c网页版最新登录地址官方页面，提供最新入口直达、域名变更说明、安全登录步骤与常见问题解答，帮助用户安全顺畅访问17c网页版。">
+<meta name="keywords" content="17c网页版,17c网页版最新登录地址,17c官网入口,17c登录">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.17c-official.example/">
+<style>
+:root{
+  --brand:#1f6fdb;
+  --brand-dark:#12458f;
+  --brand-light:#e8f1fe;
+  --accent:#ff7a3d;
+  --ink:#111a2b;
+  --ink-2:#3d4a60;
+  --muted:#6b7a92;
+  --line:#dbe4f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#1a9e6b;
+  --warn:#c9560c;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(17,32,64,.08);
+  --shadow-lg:0 14px 40px rgba(17,32,64,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0;
+}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand-dark);
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),#3ea1ff);
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(31,111,219,.35);
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  flex-direction:column;gap:5px;padding:0;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .25s,opacity .25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.main-nav ul{
+  display:flex;gap:.15rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-block;margin-left:.5rem;padding:.55rem 1.05rem;border-radius:10px;
+  background:var(--accent);color:#fff;font-weight:700;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.header-cta:hover{text-decoration:none;transform:translateY(-1px);box-shadow:0 8px 18px rgba(255,122,61,.35)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(31,111,219,.16),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(255,122,61,.14),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#eef4fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #c9ddff;border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;font-weight:700;margin:0 0 1rem;
+}
+.dot-live{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(26,158,107,.16)}
+h1{
+  font-size:clamp(1.75rem,1.1rem + 2.6vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.5rem;font-size:1.03rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,219,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem;color:var(--muted);font-size:.88rem}
+.hero-meta strong{color:var(--ink);font-variant-numeric:tabular-nums}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow-lg);padding:1.3rem;position:relative;
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .85rem;display:flex;align-items:center;gap:.5rem}
+.hero-card h2::before{content:"";width:4px;height:18px;border-radius:3px;background:var(--accent)}
+.addr-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.addr-list li{
+  display:flex;align-items:center;justify-content:space-between;gap:.7rem;
+  border:1px solid var(--line);border-radius:11px;padding:.6rem .8rem;
+  background:#fbfdff;transition:border-color .2s,box-shadow .2s;
+}
+.addr-list li:hover{border-color:#b9d3fb;box-shadow:0 6px 16px rgba(31,111,219,.1)}
+.addr-name{font-weight:700;font-size:.92rem}
+.addr-url{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.78rem;color:var(--muted);word-break:break-all}
+.copy-btn{
+  flex:none;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:8px;padding:.34rem .68rem;font-size:.78rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.copy-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#b9d3fb}
+.copy-btn.done{background:var(--ok);color:#fff;border-color:var(--ok)}
+.card-note{margin:.85rem 0 0;font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+main section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin:0 auto 2rem;text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem);margin:0 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.tagline{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+}
+h3{font-size:1.12rem;margin:0 0 .6rem;line-height:1.4}
+
+/* Feature grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd4fa}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.85rem;
+}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card ul{margin:.7rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.card ul li{margin-bottom:.3rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.82rem;
+  padding:.24rem .6rem;border-radius:8px;letter-spacing:.06em;
+}
+.step h3{font-size:1rem;margin-bottom:.45rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Filter + list */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.2rem;
+}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-family:inherit;font-size:.94rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,219,.12);outline:none}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.6;
+}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{background:var(--brand-light);border-color:#b9d3fb}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.no-result{display:none;text-align:center;color:var(--muted);padding:1.6rem 0;font-size:.94rem}
+.no-result.show{display:block}
+
+.news-list{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;cursor:pointer;
+}
+.news:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.news-thumb{aspect-ratio:16/9;overflow:hidden;background:#e9f0fb}
+.news-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.news:hover .news-thumb img{transform:scale(1.05)}
+.news-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:6px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.news h3{font-size:1rem;margin:0;line-height:1.45}
+.news p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.news-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.28rem .7rem;cursor:pointer;font-size:.8rem;font-family:inherit;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:#ffc7ad;background:#fff3ec;color:var(--warn)}
+.like-btn.liked{background:#fff0e8;border-color:var(--accent);color:var(--warn);font-weight:700}
+
+/* FAQ */
+.faq-list{max-width:880px;margin:0 auto;display:grid;gap:.75rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+details.faq[open]{border-color:#b9d3fb}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"＋";font-size:1.05rem;color:var(--brand);flex:none;transition:transform .2s;
+}
+details.faq[open] summary::after{transform:rotate(45deg)}
+details.faq .ans{margin:.75rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;text-align:center}
+.stat{
+  background:linear-gradient(180deg,#fff,#f7faff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.4rem 1rem;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.5rem,1rem + 1.6vw,2.1rem);color:var(--brand-dark);font-variant-numeric:tabular-nums;line-height:1.2}
+.stat span{color:var(--muted);font-size:.86rem}
+
+/* Tips / danger */
+.tips{
+  display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);
+}
+.tip{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.05rem 1.2rem;box-shadow:var(--shadow);
+}
+.tip.warn{border-left-color:var(--warn);background:#fffaf5}
+.tip h3{font-size:1rem;margin-bottom:.4rem}
+.tip p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Comment */
+.comment-box{
+  max-width:880px;margin:0 auto;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem;
+}
+.comment-box .btn{margin-bottom:1rem}
+.comments{display:grid;gap:.9rem}
+.comment{border-top:1px dashed var(--line);padding-top:.9rem}
+.comment:first-child{border-top:0;padding-top:0}
+.comment-head{display:flex;align-items:center;gap:.55rem;margin-bottom:.3rem;font-size:.86rem}
+.avatar{
+  width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.78rem;font-weight:800;
+  background:var(--brand-light);color:var(--brand-dark);flex:none;
+}
+.comment-name{font-weight:700;color:var(--ink)}
+.comment-time{color:var(--muted);font-size:.78rem}
+.comment p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Footer */
+.site-footer{background:#0f1b2d;color:#c4d0e2;padding:clamp(2.2rem,5vw,3rem) 0 1.4rem;border-top:4px solid var(--brand)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .8rem;color:#a9b8cd}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#c4d0e2;transition:color .2s}
+.site-footer a:hover{color:#fff;text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center;
+  font-size:.82rem;color:#8fa0b8;
+}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.72rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:200;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s,visibility .25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-light)}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-lg);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:520px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem}
+  .main-nav a{padding:.72rem .9rem}
+  .header-cta{margin:.5rem 0 0;text-align:center}
+  .grid-3,.grid-2,.tips{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .sec-head{margin-bottom:1.5rem}
+  .hero-meta{gap:1rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .chip{padding:.38rem .8rem;font-size:.82rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.17c-official.example/#website",
+      "name":"17c网页版",
+      "url":"https://www.17c-official.example/",
+      "inLanguage":"zh-CN",
+      "description":"17c网页版最新登录地址官方指引页面，提供入口直达、域名变更说明与安全访问建议。"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.17c-official.example/#org",
+      "name":"17c网页版",
+      "url":"https://www.17c-official.example/",
+      "description":"17c网页版官方品牌站点，专注于提供稳定、安全、便捷的网页端访问体验。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"17c网页版最新登录地址在哪里查看？",
+          "acceptedAnswer":{"@type":"Answer","text":"可在本页顶部的官方地址区查看并复制当前可用入口，官方会随域名调整同步更新。"}
+        },
+        {
+          "@type":"Question",
+          "name":"打开17c网页版登录地址显示无法访问怎么办？",
+          "acceptedAnswer":{"@type":"Answer","text":"建议刷新页面、更换主流浏览器或网络环境，并核对域名拼写是否与官方公布一致。"}
+        },
+        {
+          "@type":"Question",
+          "name":"使用17c网页版需要下载客户端吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"无需下载客户端，直接通过浏览器访问17c网页版即可完成登录与使用。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何确认访问的是17c官网入口而非第三方页面？",
+          "acceptedAnswer":{"@type":"Answer","text":"请核对地址栏域名与官方发布的信息一致，不要通过陌生来源的短链或二维码进入。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="17c网页版首页">
+      <span class="logo-mark" aria-hidden="true">17c</span>
+      <span>17c网页版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#address" class="active">登录地址</a></li>
+        <li><a href="#features">核心特性</a></li>
+        <li><a href="#guide">登录流程</a></li>
+        <li><a href="#news">入口资讯</a></li>
+        <li><a href="#safe">安全提示</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#address" class="header-cta">立即进入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot-live" aria-hidden="true"></span>官方地址已同步更新 · 2026年12月</p>
+        <h1>17c网页版<em>最新登录地址</em>与安全访问指引</h1>
+        <p class="lead">17c网页版为浏览器端用户提供清晰、稳定的访问方式。本页面集中整理17c网页版最新登录地址、17c官网入口核对方法与登录注意事项，帮助你在任何终端上快速找到正确入口，避免误入非官方页面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#address">查看可用地址</a>
+          <a class="btn btn-ghost" href="#guide">了解登录流程</a>
+        </div>
+        <div class="hero-meta">
+          <span>地址更新时间：<strong>2026-12-03</strong></span>
+          <span>当前可用入口：<strong>3 个</strong></span>
+          <span>页面状态：<strong>正常</strong></span>
+        </div>
+      </div>
+
+      <aside class="hero-card" id="address" aria-labelledby="addrTitle">
+        <h2 id="addrTitle">官方入口地址</h2>
+        <ul class="addr-list">
+          <li>
+            <div>
+              <div class="addr-name">17c网页版主入口</div>
+              <div class="addr-url" data-url="https://www.17c-official.example/">www.17c-official.example</div>
+            </div>
+            <button class="copy-btn" type="button" data-copy="https://www.17c-official.example/">复制</button>
+          </li>
+          <li>
+            <div>
+              <div class="addr-name">17c网页版备用入口 A</div>
+              <div class="addr-url" data-url="https://m.17c-official.example/">m.17c-official.example</div>
+            </div>
+            <button class="copy-btn" type="button" data-copy="https://m.17c-official.example/">复制</button>
+          </li>
+          <li>
+            <div>
+              <div class="addr-name">17c网页版备用入口 B</div>
+              <div class="addr-url" data-url="https://go.17c-official.example/">go.17c-official.example</div>
+            </div>
+            <button class="copy-btn" type="button" data-copy="https://go.17c-official.example/">复制</button>
+          </li>
+        </ul>
+        <p class="card-note">提示：请以本页公布的17c网页版最新登录地址为准，收藏后直接从书签进入，减少搜索带来的风险。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Why 17c</span>
+        <h2>为什么选择17c网页版</h2>
+        <p>17c网页版围绕“快速进入、稳定加载、清晰引导”三个方向持续优化，让登录地址的查找与使用变得更简单可靠。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>即时进入不等待</h3>
+          <p>17c网页版采用轻量化前端架构，进入登录地址后首屏加载快，减少等待时间，适合日常高频访问。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔗</div>
+          <h3>多入口备用机制</h3>
+          <p>官方同时维护主入口与备用入口，当某条线路波动时，可在本页直接切换其他17c登录地址继续访问。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>全终端自适应</h3>
+          <p>从手机、平板到桌面浏览器，17c网页版页面均能自动适配，无需安装额外插件或客户端。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>访问指引完善</h3>
+          <p>每个入口均配有核对说明与安全提示，帮助你确认当前访问的确实是17c官网入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Login guide</span>
+        <h2>17c网页版登录地址使用流程</h2>
+        <p>按照下面四步操作，几分钟内即可完成从查找地址到成功进入17c网页版的完整过程。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>获取官方地址</h3>
+          <p>回到本页顶部“官方入口地址”区域，选择一个17c网页版最新登录地址，点击复制按钮保存到剪贴板。</p>
+        </article>
+        <article class="step">
+          <h3>粘贴到浏览器地址栏</h3>
+          <p>打开手机或电脑浏览器，将复制的地址粘贴至地址栏并访问，注意不要通过陌生聊天链接跳转。</p>
+        </article>
+        <article class="step">
+          <h3>核对域名与页面标识</h3>
+          <p>进入后先确认地址栏域名与官方公布一致，页面标题与标识应清晰对应17c网页版，确认无误再输入信息。</p>
+        </article>
+        <article class="step">
+          <h3>完成登录并收藏</h3>
+          <p>按页面提示完成登录后，将该地址加入浏览器书签或收藏夹，下次直接从收藏进入17c官网入口。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Updates</span>
+        <h2>17c网页版入口资讯与使用解析</h2>
+        <p>这里汇总与17c网页版最新登录地址相关的更新说明、访问技巧与线路状态解读，可按标签筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="newsSearch" class="skip">搜索入口资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索：入口、域名、登录、安全…" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="资讯标签筛选">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="address">地址更新</button>
+          <button class="chip" type="button" data-filter="tips">访问技巧</button>
+          <button class="chip" type="button" data-filter="safe">安全提示</button>
+        </div>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news" data-tag="address" data-text="域名更新 备用入口 17c网页版最新登录地址 2026年12月线路">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=640&q=70" alt="17c网页版登录地址域名更新示意" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">地址更新</span>
+            <h3>17c网页版最新登录地址完成十二月线路同步</h3>
+            <p>本次更新对主入口与两条备用入口进行统一核对，页面跳转链路更短，登录页面首屏渲染平均耗时明显下降，移动端表现尤其稳定。</p>
+            <div class="news-foot">
+              <span>2026-12-01</span>
+              <button class="like-btn" type="button" data-likes="126" aria-label="点赞这条资讯">👍 <span>126</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="safe" data-text="安全 域名核对 钓鱼 17c官网入口 收藏 书签">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=640&q=70" alt="核对17c官网入口域名的安全提示配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">安全提示</span>
+            <h3>认准官方域名：避免把仿冒页面当成17c官网入口</h3>
+            <p>部分第三方页面会模仿17c网页版界面外观，建议每次访问前核对地址栏完整域名，并通过收藏夹进入，不点击来源不明的短链接。</p>
+            <div class="news-foot">
+              <span>2026-11-28</span>
+              <button class="like-btn" type="button" data-likes="98" aria-label="点赞这条资讯">👍 <span>98</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="tips" data-text="访问技巧 加载慢 浏览器 缓存 17c网页版登录地址">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=70" alt="使用浏览器访问17c网页版登录地址的速度优化配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">访问技巧</span>
+            <h3>访问慢或打不开？四条常见排查思路</h3>
+            <p>先清理浏览器缓存再重试，其次更换网络环境，再核对所粘贴地址是否为完整的17c网页版最新登录地址，最后切换到备用入口。</p>
+            <div class="news-foot">
+              <span>2026-11-25</span>
+              <button class="like-btn" type="button" data-likes="73" aria-label="点赞这条资讯">👍 <span>73</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="address" data-text="移动端 手机 入口 17c登录 地址 更新">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?auto=format&fit=crop&w=640&q=70" alt="手机端访问17c网页版最新登录地址示意" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">地址更新</span>
+            <h3>移动端专用入口上线，手机访问更省流量</h3>
+            <p>面向手机浏览器优化的入口在图片与样式资源上做了精简，弱网环境下仍能快速呈现登录区域，适合出行途中临时访问17c网页版。</p>
+            <div class="news-foot">
+              <span>2026-11-20</span>
+              <button class="like-btn" type="button" data-likes="64" aria-label="点赞这条资讯">👍 <span>64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="tips" data-text="书签 收藏 桌面快捷方式 17c官网入口 一键打开">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=640&q=70" alt="把17c官网入口加入浏览器书签的操作配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">访问技巧</span>
+            <h3>把入口装进书签栏：三步告别重复搜索</h3>
+            <p>首次访问成功后把页面加入书签栏，桌面端还可创建快捷方式，之后一键直达17c网页版最新登录地址，避免每次重新检索。</p>
+            <div class="news-foot">
+              <span>2026-11-16</span>
+              <button class="like-btn" type="button" data-likes="57" aria-label="点赞这条资讯">👍 <span>57</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news" data-tag="safe" data-text="隐私 密码 公共网络 安全登录 17c网页版">
+          <div class="news-thumb">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=640&q=70" alt="保护账号隐私安全登录17c网页版的配图" loading="lazy">
+          </div>
+          <div class="news-body">
+            <span class="badge">安全提示</span>
+            <h3>公共网络下登录的五个注意事项</h3>
+            <p>尽量避免在公共 Wi-Fi 输入敏感信息，登录前确认页面协议与证书，登录后及时退出，不在公用设备上保存17c登录状态。</p>
+            <div class="news-foot">
+              <span>2026-11-10</span>
+              <button class="like-btn" type="button" data-likes="45" aria-label="点赞这条资讯">👍 <span>45</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的资讯，请更换关键词或切换标签后再试。</p>
+    </div>
+  </section>
+
+  <section id="safe">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Security</span>
+        <h2>17c登录安全提示</h2>
+        <p>找到地址只是第一步，安全使用同样重要。以下建议适用于所有通过17c网页版最新登录地址访问的用户。</p>
+      </div>
+      <div class="tips">
+        <article class="tip">
+          <h3>核对完整域名</h3>
+          <p>访问前看清地址栏中的主域名部分是否与官方公布的一致，警惕仅差一个字符的高仿域名，这是识别17c官网入口最直接的依据。</p>
+        </article>
+        <article class="tip warn">
+          <h3>拒绝陌生来源链接</h3>
+          <p>群聊、广告弹窗、二维码中出现的所谓“新地址”存在风险，建议始终以本页公布的17c网页版最新登录地址作为唯一参照。</p>
+        </article>
+        <article class="tip">
+          <h3>不在第三方页面输入信息</h3>
+          <p>如果跳转后出现额外的资料填写或验证弹窗，应立即关闭并重新通过官方地址进入，避免信息被非官方页面获取。</p>
+        </article>
+        <article class="tip">
+          <h3>定期更新浏览器</h3>
+          <p>保持主流浏览器为最新版本，有助于获得更好的兼容性与安全防护能力，也能让17c网页版的页面资源加载更顺畅。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><strong>3</strong><span>当前可用官方入口</span></div>
+        <div class="stat"><strong>12</strong><span>2026年已同步更新次数</span></div>
+        <div class="stat"><strong>1.2s</strong><span>移动端平均首屏渲染</span></div>
+        <div class="stat"><strong>7×24</strong><span>入口状态持续监测</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于17c网页版登录地址的常见问题</h2>
+        <p>整理用户在查找与使用17c网页版最新登录地址时最常遇到的疑问，点击问题即可展开查看解答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>17c网页版最新登录地址应该在哪里查看？</summary>
+          <p class="ans">本页顶部“官方入口地址”区域即为当前公布的有效入口，官方会随域名调整同步更新，并在地址下方标注更新时间，建议直接收藏本页或其中一个入口。</p>
+        </details>
+        <details class="faq">
+          <summary>打开17c网页版登录地址显示无法访问怎么办？</summary>
+          <p class="ans">请依次尝试刷新页面、更换浏览器、切换网络环境，并核对粘贴的地址是否完整且与官方公布一致。若仍无法访问，可改用备用入口继续尝试。</p>
+        </details>
+        <details class="faq">
+          <summary>使用17c网页版需要下载客户端吗？</summary>
+          <p class="ans">不需要。17c网页版基于浏览器运行，手机、平板与电脑均可直接访问，不占用额外安装空间，也无需频繁更新。</p>
+        </details>
+        <details class="faq">
+          <summary>如何判断当前页面是17c官网入口而不是仿冒页面？</summary>
+          <p class="ans">重点看地址栏完整域名，同时观察页面标题、标识与整体结构是否与本页一致。不要通过陌生短链、二维码或广告位跳转进入，避免误入仿冒页面。</p>
+        </details>
+        <details class="faq">
+          <summary>登录地址会频繁变化吗？如何减少查找成本？</summary>
+          <p class="ans">地址调整主要发生在线路优化或域名升级时，并非日常频繁变动。将本页加入收藏夹，或把其一入口创建为桌面快捷方式，可显著减少重复查找。</p>
+        </details>
+        <details class="faq">
+          <summary>更换设备后原来的收藏还能用吗？</summary>
+          <p class="ans">浏览器收藏通常不会跨设备同步，新设备上请重新访问本页获取当前有效的17c网页版最新登录地址，再添加到新设备的书签中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Feedback</span>
+        <h2>用户访问反馈</h2>
+        <p>以下是用户在查找与使用17c网页版最新登录地址过程中的真实体验反馈，点击按钮可展开更多内容。</p>
+      </div>
+      <div class="comment-box">
+        <button class="btn btn-ghost" type="button" id="moreBtn" aria-expanded="false" aria-controls="commentList">展开更多反馈</button>
+        <div class="comments" id="commentList">
+          <article class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">林</span>
+              <span class="comment-name">林先生</span>
+              <span class="comment-time">2026-12-02</span>
+            </div>
+            <p>按本页的步骤复制地址后直接进入，比之前每次搜索省事很多，也确认了域名是对得上的。</p>
+          </article>
+          <article class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">周</span>
+              <span class="comment-name">周女士</span>
+              <span class="comment-time">2026-11-29</span>
+            </div>
+            <p>手机端主入口加载有点慢，换成备用入口之后很快就打开了，备用入口这个安排很实用。</p>
+          </article>
+          <article class="comment">
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">陈</span>
+              <span class="comment-name">陈同学</span>
+              <span class="comment-time">2026-11-26</span>
+            </div>
+            <p>安全提示部分写得很细，尤其是核对完整域名那条，之前确实差点点到仿冒页面。</p>
+          </article>
+          <article class="comment extra" hidden>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">吴</span>
+              <span class="comment-name">吴先生</span>
+              <span class="comment-time">2026-11-22</span>
+            </div>
+            <p>把入口放进书签栏之后体验提升明显，再也不用担心记错地址，希望后续更新继续保持同步。</p>
+          </article>
+          <article class="comment extra" hidden>
+            <div class="comment-head">
+              <span class="avatar" aria-hidden="true">赵</span>
+              <span class="comment-name">赵女士</span>
+              <span class="comment-time">2026-11-18</span>
+            </div>
+            <p>FAQ 里关于更换设备后收藏不能同步的提醒很贴心，我在新手机上重新加了一次书签。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>17c网页版</h4>
+        <p>官方地址指引站点，专注提供17c网页版最新登录地址、17c官网入口核对方法与安全访问建议，帮助用户快速、安心地进入页面。</p>
+        <p>地址更新时间：2026-12-03</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#address">官方入口地址</a></li>
+          <li><a href="#features">核心特性</a></li>
+          <li><a href="#guide">登录流程</a></li>
+          <li><a href="#news">入口资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#safe">安全提示</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">用户反馈</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>访问建议</h4>
+        <ul>
+          <li>核对域名后再输入信息</li>
+          <li>收藏官方入口备用</li>
+          <li>线路波动时切换入口</li>
+          <li>公共网络谨慎登录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 17c网页版 · 保留所有权利</span>
+      <span>本页收录的17c网页版最新登录地址仅用于访问引导与安全说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制地址 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      var done = function(){
+        btn.textContent = '已复制';
+        btn.classList.add('done');
+        showToast('已复制17c网页版登录地址');
+        setTimeout(function(){
+          btn.textContent = '复制';
+          btn.classList.remove('done');
+        }, 1600);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ showToast('复制失败，请手动选择地址'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 资讯搜索与标签筛选 */
+  var newsList = document.getElementById('newsList');
+  var items = Array.prototype.slice.call(newsList.querySelectorAll('.news'));
+  var searchInput = document.getElementById('newsSearch');
+  var noResult = document.getElementById('noResult');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var matchTag = (activeFilter === 'all') || (item.getAttribute('data-tag') === activeFilter);
+      var txt = ((item.getAttribute('data-text') || '') + ' ' + item.textContent).toLowerCase();
+      var matchKw = !kw || txt.indexOf(kw) !== -1;
+      var ok = matchTag && matchKw;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.classList.toggle('show', shown === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var span = btn.querySelector('span');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        btn.setAttribute('aria-label','点赞这条资讯');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        btn.setAttribute('aria-label','取消点赞');
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var moreBtn = document.getElementById('moreBtn');
+  var extras = Array.prototype.slice.call(document.querySelectorAll('.comment.extra'));
+  moreBtn.addEventListener('click', function(){
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(c){ c.hidden = expanded; });
+    moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    moreBtn.textContent = expanded ? '展开更多反馈' : '收起反馈';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        toTop.classList.toggle('show', window.scrollY > 420);
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
